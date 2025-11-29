@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beauty Cosmetics Store</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f2fa;
+            margin: 0;
+        }
+        header {
+            background: #d63384;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: #b81f6b;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            width: 90%;
+            margin: auto;
+        }
+        .login-box {
+            width: 300px;
+            margin: 20px auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+        }
+        .login-box input {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 5px;
+            border: 1px solid #aaa;
+        }
+        .login-box button {
+            width: 100%;
+            padding: 10px;
+            background: #d63384;
+            border: none;
+            color: white;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        h2 {
+            text-align: center;
+            color: #b81f6b;
+        }
+        .products {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .product-card {
+            width: 250px;
+            background: white;
+            margin: 15px;
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0 0 10px #ccc;
+        }
+        .product-card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        footer {
+            background: #d63384;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Beauty Cosmetics Store</h1>
+    <p>Your one-stop shop for Forever, Lakme, Blue Heaven & many more!</p>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#products">Products</a>
+    <a href="#login">Login</a>
+    <a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+    <!-- Login Section -->
+    <div id="login" class="login-box">
+        <h2>Login</h2>
+        <input type="text" placeholder="Enter Email">
+        <input type="password" placeholder="Enter Password">
+        <button>Login</button>
+    </div>
+
+    <!-- Product Section -->
+    <h2 id="products">Our Cosmetic Products</h2>
+
+    <div class="products">
+
+        <div class="product-card">
+            <img src="https://via.placeholder.com/250x200?text=Forever+Product" alt="Forever Product">
+            <h3>Forever Aloe Lips</h3>
+            <p>₹199</p>
+        </div>
+
+        <div class="product-card">
+            <img src="https://via.placeholder.com/250x200?text=Lakme+Product" alt="Lakme Product">
+            <h3>Lakme Lipstick</h3>
+            <p>₹399</p>
+        </div>
+
+        <div class="product-card">
+            <img src="https://via.placeholder.com/250x200?text=Blue+Heaven+Product" alt="Blue Heaven Product">
+            <h3>Blue Heaven Eyeliner</h3>
+            <p>₹120</p>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    © 2025 Beauty Cosmetics Store — All Rights Reserved.
+</footer>
+
+</body>
+</html>
